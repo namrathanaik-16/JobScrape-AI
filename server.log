@@ -1,0 +1,8 @@
+Job Scraper Backend running on port 5005
+Scraping request received: time=last_24_hours, skills=Python, location=Bengaluru, India
+Fetching live data from massive real-time API aggregators...
+Fetched and cached 221 total actual real-world jobs.
+Daily fresh scrape request received
+Scraping request received: time=last_24_hours, skills=Python, location=Bengaluru, India
+Scraping request received: time=last_24_hours, skills=Java, location=Bengaluru, India
+Scraping request received: time=last_24_hours, skills=Python, location=Bengaluru, India
